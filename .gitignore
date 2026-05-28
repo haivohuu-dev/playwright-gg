@@ -15,6 +15,9 @@ tiktok_auth_state.json
 # Các ảnh chụp màn hình kết quả chạy tự động hóa
 *.png
 
+# Log của script săn deal
+hunt-deal.log
+
 # Python cache và file biên dịch
 __pycache__/
 *.pyc
