@@ -6,6 +6,11 @@ ENV/
 
 # File lưu trạng thái đăng nhập (chứa Cookies nhạy cảm)
 auth_state.json
+tiktok_auth_state.json
+
+# Biến môi trường (chứa username / password)
+.env
+.env.local
 
 # Các ảnh chụp màn hình kết quả chạy tự động hóa
 *.png
